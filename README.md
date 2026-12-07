@@ -1,4 +1,9 @@
-# social-scan
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_bus_500
+- GitLab: https://gitlab.com/BENDER_5000/sc_bus_500
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 Buscador de **perfiles públicos** en redes sociales y otras plataformas a partir de una frase, un nick o parte de una palabra.
 
